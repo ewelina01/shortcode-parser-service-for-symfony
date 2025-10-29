@@ -11,3 +11,4 @@ Shortcode Parser is used for placing links with encoded information like emails 
 
 
 File should be placed in Symfony catalog: /src/Service/ShortcodeParser.php
+
